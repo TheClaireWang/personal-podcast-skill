@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>我的私人播客日报</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:32px 18px 64px;max-width:760px;background:#f6f4ec;color:#173e35;font:16px/1.7 system-ui;overflow-wrap:anywhere}header{display:flex;justify-content:space-between;flex-wrap:wrap;font:bold 12px/2 system-ui;letter-spacing:1px}h1{font: bold clamp(26px,6vw,40px)/1.3 serif;margin:16px 0}nav{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #bfcac0;padding:15px 0;text-align:center}strong{display:block;font-size:19px}small{font-size:13px;color:#536962}article,section{padding:20px;border-radius:18px;margin:16px 0;background:white}article{background:#104a40;color:white}article b{color:#d7f49a}h2{font-size:19px;margin:20px 0 8px}article h2,section h2{margin-top:5px}summary{cursor:pointer;font-weight:bold}summary small{display:block;margin:5px 0}details details{border-top:1px solid #ddd;padding-top:10px}a,b{color:#007358}p{margin:7px 0 14px}aside{background:#e3eed3;padding:18px;border-radius:16px}footer{margin-top:25px;font-size:13px} @media(max-width:430px){nav{grid-template-columns:repeat(2,1fr);gap:12px}} 
+</style><body><header>◉ MY PODCAST DAILY <span>{{date}}</span></header><h1>我的私人播客日报</h1>
+<nav>{{stats}}</nav><article><b>01　今天先听哪一段</b><h2>{{pick}}</h2>{{why}}</article>
+<h2>02　逐期卡片</h2>{{cards}}
+<h2>03　放在一起看</h2><p>{{compare}}</p><aside><b>今天试一件事</b><br>{{action}}</aside>
+<footer><b>来源与缺口</b><p>{{sources}}</p>回到对话告诉我「第一条已知」或「下次多找这样的案例」。<hr>私人播客日报　/　V1.0</footer></body></html>
